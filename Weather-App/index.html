@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AtmosView — City Weather Lookup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <header class="app-header">
+        <p class="eyebrow">Atmospheric Telemetry</p>
+        <h1>AtmosView</h1>
+        <p class="subtitle">Select a city to inspect live conditions, wind, and humidity.</p>
+      </header>
+
+      <section class="controls" aria-label="City selector">
+        <select id="city-select" aria-label="Choose a city">
+          <option value=""></option>
+          <option value="new york">New York</option>
+          <option value="los angeles">Los Angeles</option>
+          <option value="chicago">Chicago</option>
+          <option value="paris">Paris</option>
+          <option value="tokyo">Tokyo</option>
+          <option value="london">London</option>
+        </select>
+        <button id="get-weather-btn" type="button">Get Weather</button>
+      </section>
+
+      <section id="weather-display" class="weather-card" aria-live="polite">
+        <div class="location-banner">
+          <div>
+            <p class="label">Location</p>
+            <h2 id="location">N/A</h2>
+          </div>
+          <div class="condition-pill">
+            <img id="weather-icon" src="" alt="Weather icon" />
+            <span id="weather-main">N/A</span>
+          </div>
+        </div>
+
+        <dl class="metrics-grid">
+          <div class="metric">
+            <dt>Temperature</dt>
+            <dd id="main-temperature">N/A</dd>
+          </div>
+          <div class="metric">
+            <dt>Feels Like</dt>
+            <dd id="feels-like">N/A</dd>
+          </div>
+          <div class="metric">
+            <dt>Humidity</dt>
+            <dd id="humidity">N/A</dd>
+          </div>
+          <div class="metric">
+            <dt>Wind Speed</dt>
+            <dd id="wind">N/A</dd>
+          </div>
+          <div class="metric">
+            <dt>Wind Gust</dt>
+            <dd id="wind-gust">N/A</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
